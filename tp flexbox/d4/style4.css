@@ -1,0 +1,10 @@
+.galeria {
+
+display: flex;
+height: 10px;
+width: 20px;
+
+flex-wrap: wrap;
+gap: 16px ;
+align-items: center;
+}
